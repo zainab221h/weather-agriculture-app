@@ -1,0 +1,257 @@
+.crop-suggestions {
+  background-color: rgba(254, 250, 224, 0.85);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.crop-suggestions h2 {
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(96, 108, 56, 0.3);
+  padding-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.current-conditions {
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  color: var(--secondary-color);
+  text-align: center;
+}
+
+.crop-suggestions-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.crop-list-container {
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.crop-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.crop-card {
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  border-left: 4px solid var(--primary-color);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.crop-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.crop-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.crop-icon {
+  font-size: 1.5rem;
+  margin-right: 0.75rem;
+  color: var(--primary);
+}
+
+.crop-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+.crop-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.crop-detail {
+  display: flex;
+  align-items: center;
+}
+
+.crop-detail-label {
+  font-weight: 600;
+  color: var(--primary-dark);
+  margin-right: 0.5rem;
+  min-width: 80px;
+}
+
+.crop-detail-value {
+  color: var(--accent-dark);
+}
+
+.suitability-high {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.suitability-medium {
+  color: #f57c00;
+  font-weight: 600;
+}
+
+.suitability-low {
+  color: #c62828;
+  font-weight: 600;
+}
+
+.condition-note {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #c62828;
+}
+
+.crop-calendar-container {
+  width: 100%;
+  max-width: 600px;
+  margin-left: 0;
+}
+
+.crop-calendar {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-top: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.crop-calendar h3 {
+  color: var(--primary-dark);
+  margin-bottom: 1.25rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-align: center;
+  border-bottom: 1px solid rgba(96, 108, 56, 0.3);
+  padding-bottom: 0.75rem;
+}
+
+.calendar-legend {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  justify-content: center;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--primary-dark);
+}
+
+.legend-color {
+  width: 24px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.legend-color.planting {
+  background-color: var(--primary);
+}
+
+.legend-color.harvesting {
+  background-color: var(--accent-warm);
+}
+
+.calendar-grid {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 3px;
+}
+
+.months-header th {
+  text-align: center;
+  font-weight: 600;
+  color: var(--primary-dark);
+  padding: 4px 2px;
+  font-size: 0.8rem;
+}
+
+.month-label.current-month {
+  color: #ffffff;
+  background-color: var(--primary-dark);
+  border-radius: 4px;
+}
+
+.growing-season {
+  height: 30px;
+}
+
+.season-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+  padding: 4px 8px 4px 0;
+  vertical-align: middle;
+  white-space: nowrap;
+  text-align: left;
+}
+
+.month-block {
+  padding: 0;
+  height: 30px;
+  vertical-align: middle;
+}
+
+.month-block-inner {
+  height: 24px;
+  border-radius: 4px;
+  transition: transform 0.2s;
+}
+
+.month-block-inner.planting {
+  background-color: var(--primary);
+}
+
+.month-block-inner.harvesting {
+  background-color: var(--accent-warm);
+}
+
+.month-block-inner.inactive {
+  background-color: #e0e0e0;
+}
+
+.month-block-inner.current-month {
+  border: 2px solid var(--primary-dark);
+}
+
+.month-block:hover .month-block-inner {
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .crop-list {
+    grid-template-columns: 1fr;
+  }
+  
+  .calendar-legend {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .calendar-grid {
+    grid-template-columns: 80px 1fr;
+  }
+} 

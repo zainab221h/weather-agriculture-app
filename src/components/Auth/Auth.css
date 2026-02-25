@@ -1,0 +1,124 @@
+.auth-form {
+  background-color: var(--light-bg);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.standalone-auth {
+  max-width: 450px;
+  margin: 80px auto;
+  border: 1px solid rgba(96, 108, 56, 0.2);
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.standalone-auth h2 {
+  margin-bottom: 2rem;
+}
+
+.auth-form h2 {
+  color: var(--primary-dark);
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.auth-form label {
+  font-weight: 500;
+  color: var(--primary-dark);
+}
+
+.auth-form .form-control {
+  background-color: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(96, 108, 56, 0.3);
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.auth-form .form-control:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.2rem rgba(96, 108, 56, 0.2);
+}
+
+.auth-form .btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  padding: 0.75rem;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.auth-form .btn-primary:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.auth-form .btn-primary:disabled {
+  background-color: var(--primary-light);
+  border-color: var(--primary-light);
+}
+
+.auth-links {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.auth-links button {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}
+
+.auth-links button:hover {
+  color: var(--primary-dark);
+}
+
+/* Profile Styles */
+.saved-items {
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+  padding: 10px;
+  max-height: 150px;
+  overflow-y: auto;
+  border: 1px solid rgba(96, 108, 56, 0.2);
+}
+
+.saved-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  margin-bottom: 5px;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 4px;
+  border-left: 3px solid var(--primary);
+}
+
+.saved-item:last-child {
+  margin-bottom: 0;
+}
+
+.saved-item span {
+  font-weight: 500;
+  color: var(--primary-dark);
+}
+
+.saved-item button {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 576px) {
+  .auth-form {
+    padding: 1.5rem;
+  }
+  
+  .standalone-auth {
+    margin: 40px auto;
+    width: 90%;
+  }
+} 

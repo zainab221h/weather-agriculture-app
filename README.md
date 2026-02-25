@@ -1,70 +1,123 @@
-# Getting Started with Create React App
+# FarmWeather - Weather and Agriculture Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+FarmWeather is a full-stack application designed to help farmers make climate-smart decisions by providing real-time weather data and crop recommendations based on current conditions.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Real-time weather information for any location
+- Current location weather using geolocation
+- Crop recommendations based on current weather conditions
+- Planting and harvesting calendar
+- User authentication and profiles
+- Save favorite locations and preferred crops
+- Historical weather data tracking
 
-### `npm start`
+## Technology Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Frontend
+- React.js
+- Bootstrap & React Bootstrap
+- Axios for API requests
+- React Icons
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Backend
+- Node.js
+- Express.js
+- MongoDB & Mongoose
+- JWT Authentication
+- OpenWeatherMap API integration
 
-### `npm test`
+## Prerequisites
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Before running the application, make sure you have:
 
-### `npm run build`
+- Node.js (v14 or later)
+- MongoDB installed and running (or a MongoDB Atlas account)
+- npm or yarn package manager
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Installation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. Clone the repository
+   ```
+   git clone <repository-url>
+   cd weather-agriculture-app
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. Install dependencies for both frontend and backend
+   ```
+   # Install frontend dependencies
+   npm install
+   
+   # Install backend dependencies
+   cd backend
+   npm install
+   cd ..
+   ```
 
-### `npm run eject`
+3. Configure environment variables
+   - Create a `.env` file in the backend directory
+   ```
+   PORT=5000
+   MONGO_URI=mongodb://localhost:27017/farmweather
+   JWT_SECRET=your_jwt_secret_key
+   WEATHER_API_KEY=your_openweather_api_key
+   ```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+4. Seed the database with initial crop data
+   ```
+   cd backend
+   node scripts/seedCrops.js
+   cd ..
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Running the Application
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Running with start script (Recommended)
+```
+# Make the start script executable (if not already)
+chmod +x start.sh
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+# Run the application
+./start.sh
+```
 
-## Learn More
+### Running manually
+```
+# Terminal 1 - Start the backend server
+cd backend
+npm run dev
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# Terminal 2 - Start the frontend server
+cd ..
+npm start
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+The application will be accessible at:
+- Frontend: http://localhost:3000
+- Backend API: http://localhost:5000
 
-### Code Splitting
+## API Endpoints
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Authentication
+- **Register User**: `POST /api/auth/register`
+- **Login User**: `POST /api/auth/login`
+- **Get Current User**: `GET /api/auth/me`
+- **Update User Profile**: `PUT /api/auth/updateprofile`
 
-### Analyzing the Bundle Size
+### Weather
+- **Get Weather for Location**: `GET /api/weather/:location`
+- **Get Weather by Coordinates**: `GET /api/weather/coords/:lat/:lon`
+- **Get Weather History**: `GET /api/weather/history`
+- **Get Weather History by Location**: `GET /api/weather/history/:location`
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Crops
+- **Get All Crops**: `GET /api/crops`
+- **Get Single Crop**: `GET /api/crops/:id`
+- **Get Crop Recommendations**: `POST /api/crops/recommendations`
+- **Create Crop**: `POST /api/crops`
+- **Update Crop**: `PUT /api/crops/:id`
+- **Delete Crop**: `DELETE /api/crops/:id`
 
-### Making a Progressive Web App
+## License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is licensed under the MIT License.

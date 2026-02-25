@@ -1,0 +1,268 @@
+======================================================
+       FARMWEATHER APPLICATION DATA EXPLORER          
+======================================================
+
+1. Checking API status...
+✓ API is running: FarmWeather API is running
+
+2. Logging in with demo account...
+✓ Login successful
+User data: {"_id":"demo-user","name":"Demo User","email":"demo@example.com","farmLocation":"Demo Farm","role":"user","isDemo":true}
+
+3. Fetching user profile...
+✓ Profile data retrieved
+{
+  "success": true,
+  "user": {
+    "_id": "demo-user",
+    "name": "Demo User",
+    "email": "demo@example.com",
+    "farmLocation": "Demo Farm",
+    "role": "user",
+    "isDemo": true
+  }
+}
+
+4. Fetching crop recommendations...
+✓ Crop recommendations retrieved
+Total recommendations: 5
+Top 3 recommendations:
+  1. Corn (Maize) (🌽) - Suitability: High
+     Score: 87%, Temp: 94%, Humidity: 80%
+  2. Wheat (🌾) - Suitability: High
+     Score: 82%, Temp: 90%, Humidity: 83%
+  3. Rice (🍚) - Suitability: High
+     Score: 80%, Temp: 100%, Humidity: 33%
+
+All crop data:
+{
+  "success": true,
+  "data": [
+    {
+      "_id": "fallback-corn",
+      "name": "Corn (Maize)",
+      "icon": "🌽",
+      "tempMin": 15,
+      "tempMax": 32,
+      "tempOptimal": 24,
+      "humidityMin": 55,
+      "humidityMax": 80,
+      "humidityOptimal": 65,
+      "soil": "Well-draining, rich soil",
+      "seasons": {
+        "planting": [
+          4,
+          5,
+          6
+        ],
+        "harvesting": [
+          8,
+          9,
+          10
+        ]
+      },
+      "description": "Warm-season crop that requires consistent moisture.",
+      "tips": "Plant in blocks rather than single rows for better pollination.",
+      "tempScore": 94.11764705882354,
+      "humidityScore": 80,
+      "seasonScore": 85,
+      "overallScore": 87.14705882352942,
+      "suitability": "High"
+    },
+    {
+      "_id": "fallback-wheat",
+      "name": "Wheat",
+      "icon": "🌾",
+      "tempMin": 10,
+      "tempMax": 24,
+      "tempOptimal": 18,
+      "humidityMin": 40,
+      "humidityMax": 70,
+      "humidityOptimal": 55,
+      "soil": "Loamy",
+      "seasons": {
+        "planting": [
+          9,
+          10,
+          11
+        ],
+        "harvesting": [
+          4,
+          5,
+          6
+        ]
+      },
+      "description": "A staple cereal crop that grows well in temperate climates.",
+      "tips": "Ensure adequate drainage and moderate watering.",
+      "tempScore": 90,
+      "humidityScore": 83.33333333333334,
+      "seasonScore": 70,
+      "overallScore": 82,
+      "suitability": "High"
+    },
+    {
+      "_id": "fallback-rice",
+      "name": "Rice",
+      "icon": "🍚",
+      "tempMin": 20,
+      "tempMax": 35,
+      "tempOptimal": 25,
+      "humidityMin": 60,
+      "humidityMax": 90,
+      "humidityOptimal": 80,
+      "soil": "Clay",
+      "seasons": {
+        "planting": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "harvesting": [
+          9,
+          10,
+          11
+        ]
+      },
+      "description": "Thrives in warm, humid environments with standing water.",
+      "tips": "Requires consistent flooding for optimal growth.",
+      "tempScore": 100,
+      "humidityScore": 33.33333333333334,
+      "seasonScore": 100,
+      "overallScore": 80,
+      "suitability": "High"
+    },
+    {
+      "_id": "fallback-tomato",
+      "name": "Tomato",
+      "icon": "🍅",
+      "tempMin": 15,
+      "tempMax": 30,
+      "tempOptimal": 23,
+      "humidityMin": 50,
+      "humidityMax": 75,
+      "humidityOptimal": 65,
+      "soil": "Well-draining, rich in organic matter",
+      "seasons": {
+        "planting": [
+          3,
+          4,
+          5
+        ],
+        "harvesting": [
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "description": "Popular vegetable crop that needs warm weather and moderate humidity.",
+      "tips": "Provide support for plants and consistent watering.",
+      "tempScore": 86.66666666666667,
+      "humidityScore": 80,
+      "seasonScore": 50,
+      "overallScore": 73.66666666666667,
+      "suitability": "Medium"
+    },
+    {
+      "_id": "fallback-potato",
+      "name": "Potato",
+      "icon": "🥔",
+      "tempMin": 10,
+      "tempMax": 25,
+      "tempOptimal": 18,
+      "humidityMin": 50,
+      "humidityMax": 75,
+      "humidityOptimal": 60,
+      "soil": "Well-draining, loose soil",
+      "seasons": {
+        "planting": [
+          2,
+          3,
+          4
+        ],
+        "harvesting": [
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "description": "Root vegetable that prefers cool to moderate temperatures.",
+      "tips": "Hill soil around plants as they grow.",
+      "tempScore": 53.333333333333336,
+      "humidityScore": 100,
+      "seasonScore": 50,
+      "overallScore": 66.33333333333334,
+      "suitability": "Medium"
+    }
+  ],
+  "note": "Using fallback recommendations due to database unavailability"
+}
+
+Note: Using fallback recommendations due to database unavailability
+
+5. Fetching weather data...
+
+Trying location: London
+✓ Weather data retrieved:
+  Location: London, GB
+  Temperature: 22.54°C
+  Humidity: 44%
+  Wind: 2.74 m/s
+  Weather: Clouds - overcast clouds
+
+Full weather data:
+{
+  "success": true,
+  "data": {
+    "coord": {
+      "lon": -0.1257,
+      "lat": 51.5085
+    },
+    "weather": [
+      {
+        "id": 804,
+        "main": "Clouds",
+        "description": "overcast clouds",
+        "icon": "04d"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 22.54,
+      "feels_like": 22,
+      "temp_min": 22.54,
+      "temp_max": 22.54,
+      "pressure": 1016,
+      "humidity": 44,
+      "sea_level": 1016,
+      "grnd_level": 1012
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 2.74,
+      "deg": 17,
+      "gust": 3.51
+    },
+    "clouds": {
+      "all": 97
+    },
+    "dt": 1752691271,
+    "sys": {
+      "country": "GB",
+      "sunrise": 1752638524,
+      "sunset": 1752696640
+    },
+    "timezone": 3600,
+    "id": 2643743,
+    "name": "London",
+    "cod": 200
+  }
+}
+
+======================================================
+            DATA EXPLORATION COMPLETE                 
+            Results saved to data-explorer-results.txt
+======================================================

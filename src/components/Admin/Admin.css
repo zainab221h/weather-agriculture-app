@@ -1,0 +1,128 @@
+.admin-dashboard h1 {
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+.admin-dashboard .card {
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.admin-dashboard .card:hover {
+  transform: translateY(-5px);
+}
+
+.admin-dashboard .stats-icon {
+  font-size: 2.5rem;
+  opacity: 0.7;
+}
+
+.admin-dashboard .stats-cards .card:nth-child(1) .stats-icon {
+  color: #3498db;
+}
+
+.admin-dashboard .stats-cards .card:nth-child(2) .stats-icon {
+  color: #2ecc71;
+}
+
+.admin-dashboard .stats-cards .card:nth-child(3) .stats-icon {
+  color: #f1c40f;
+}
+
+.admin-dashboard .stats-cards .card:nth-child(4) .stats-icon {
+  color: #9b59b6;
+}
+
+.admin-dashboard .card-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.admin-dashboard .table-container {
+  overflow-x: auto;
+}
+
+.admin-table th {
+  white-space: nowrap;
+}
+
+.admin-toolbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.badge {
+  font-weight: normal;
+}
+
+/* Admin Layout Styles */
+.admin-layout {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.admin-sidebar {
+  background-color: #2c3e50;
+  color: white;
+  min-height: 100vh;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+}
+
+.admin-sidebar-header {
+  background-color: #233242;
+  border-bottom: 1px solid #395069;
+}
+
+.admin-sidebar-header h3 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.admin-sidebar .nav-link {
+  color: #ecf0f1;
+  padding: 12px 20px;
+  border-left: 4px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.admin-sidebar .nav-link:hover {
+  background-color: #34495e;
+  border-left-color: #f1c40f;
+}
+
+.admin-sidebar .nav-link.active {
+  background-color: #34495e;
+  border-left-color: #3498db;
+}
+
+.admin-content {
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .admin-toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .admin-toolbar .btn-group {
+    margin-top: 10px;
+    width: 100%;
+  }
+  
+  .admin-sidebar {
+    position: static;
+    min-height: auto;
+  }
+} 
